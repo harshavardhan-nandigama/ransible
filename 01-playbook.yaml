@@ -1,0 +1,5 @@
+- name: ping the server
+  host: frontend
+  tasks: #list of the tasks
+  - name: ping the server
+    ansible.builtin.png:
